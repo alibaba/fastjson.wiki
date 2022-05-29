@@ -9,7 +9,7 @@ fastjson已使用黑白名单用于防御反序列化漏洞，经研究该利用
 # 3. 升级方案
 ## 3.1升级到最新版本1.2.83 https://github.com/alibaba/fastjson/releases/tag/1.2.83 
 
-该版本涉及autotype行为变更，在某些场景会出现不兼容的情况，如遇遇到问题可以到 https://github.com/alibaba/fastjson/issues 寻求帮助。
+该版本涉及autotype行为变更，在某些场景会出现不兼容的情况，如遇遇到问题可以到 https://github.com/alibaba/fastjson/issues 寻求帮助。或者加入钉钉群 44597749 需求帮助
 
 ## 3.2 safeMode加固
 fastjson在1.2.68及之后的版本中引入了safeMode，配置safeMode后，无论白名单和黑名单，都不支持autoType，可杜绝反序列化Gadgets类变种攻击（关闭autoType注意评估对业务的影响）。

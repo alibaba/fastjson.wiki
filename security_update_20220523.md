@@ -34,6 +34,7 @@ fastjson已经开源2.0版本，在2.0版本中，不再为了兼容提供白名
 
 * https://repo1.maven.org/maven2/com/alibaba/fastjson/1.2.8_noneautotype/
 * https://repo1.maven.org/maven2/com/alibaba/fastjson/1.2.48_noneautotype/
+* https://repo1.maven.org/maven2/com/alibaba/fastjson/1.2.50_noneautotype/
 * https://repo1.maven.org/maven2/com/alibaba/fastjson/1.2.54_noneautotype/
 * https://repo1.maven.org/maven2/com/alibaba/fastjson/1.2.60_noneautotype/
 * https://repo1.maven.org/maven2/com/alibaba/fastjson/1.2.71_noneautotype/

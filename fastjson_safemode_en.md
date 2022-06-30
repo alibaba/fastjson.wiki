@@ -1,4 +1,3 @@
-fastjson_safeMode
 # Enable SafeMode
 since 1.2.68, fastjson support SafeMode, if safeMode enabled, disable autoType completely.
 
